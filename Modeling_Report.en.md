@@ -1,6 +1,4 @@
-# Smart Manufacturing: AI Reconstruction of a Christmas Snow Globe Ornament for 3D Printing
-
-*Technical Reconstruction Report*
+# Christmas Snow Globe Ornament — Traditional Blender Modeling Report
 
 A 200 mm tabletop ornament comprising a glass cover, an engraved wood base, and seven interior parts for separate resin printing and assembly. The design is a dry display; it has no liquid-filling or sealing system.
 
