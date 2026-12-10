@@ -1,0 +1,15 @@
+# Model assets are distributed together in versioned release attachments.
+*.obj
+*.mtl
+*.stl
+*.blend*
+*.zip
+/textures/
+
+# Local source documents and working records are not public deliverables.
+*.docx
+*.pdf
+*.json
+*.txt
+*.png
+!preview.png
