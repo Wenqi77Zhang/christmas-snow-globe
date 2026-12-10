@@ -12,4 +12,4 @@
 *.json
 *.txt
 *.png
-!preview.png
+!/references/*.png
