@@ -28,7 +28,7 @@ Part names match the figure labels. OBJ object names are the exact identifiers u
 
 ![Front, right, rear and top orthographic views](references/02_Orthographic_Views.png)
 
-The four views share a 20 mm reference grid and use Blender's Z-up axes. In the vertical views, Z = 0 is the wood base underside. The dashed outline represents the hidden glass cover. Use model coordinates and written dimensions for reconstruction, rather than measuring image pixels.
+The four views share a 20 mm reference grid and use Blender's Z-up axes. In the vertical views, Z = 0 is the wood base underside. The dashed outline represents the hidden glass cover. Use model coordinates and written dimensions to reproduce this reference model, rather than measuring image pixels.
 
 ## Assembly and Interfaces
 
